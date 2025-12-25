@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>স্মৃতিতে অমর | শহীদ উসমান হাদি</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/tributes.css">
+</head>
+<body>
+
+    <canvas id="petalCanvas"></canvas>
+
+    <a href="home.html" class="back-link">
+        <i class="fas fa-arrow-left"></i> ফিরে যান
+    </a>
+
+    <div class="main-wrapper">
+        <div class="candle-box">
+            <div class="candle">
+                <div class="flame" id="flame"></div>
+                <div class="wick"></div>
+                <div class="wax"></div>
+            </div>
+            <button class="ignite-btn" id="igniteBtn" onclick="igniteExperience()">
+                সম্মানের আলো জ্বালুন
+            </button>
+            <p class="counter">এ পর্যন্ত শ্রদ্ধা জানিয়েছেন: <span id="count">১২৫০</span></p>
+        </div>
+
+        <div class="glass-form" id="formCard">
+            <h3>আপনার শ্রদ্ধাঞ্জলি</h3>
+            <form id="tributeForm">
+                <input type="text" id="userName" placeholder="আপনার নাম" required>
+                <input type="tel" id="userPhone" placeholder="মোবাইল নাম্বার" required>
+                <textarea id="userMessage" placeholder="আপনার অনুভূতি..." rows="3" required></textarea>
+                <button type="submit" class="submit-btn">জমা দিন</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/tributes.js"></script>
+</body>
+</html>

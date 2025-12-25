@@ -1,0 +1,76 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #0a0a0a;
+    color: #fff;
+    font-family: 'Hind Siliguri', sans-serif;
+    line-height: 1.8;
+}
+
+.back-link {
+    position: fixed; top: 30px; left: 30px; z-index: 1000;
+    color: #d4af37; text-decoration: none; font-weight: 600;
+    background: rgba(0,0,0,0.6); padding: 10px 20px; border-radius: 50px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.bio-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.2), #0a0a0a), url('../../hero-bg.jpg');
+    background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+}
+
+.hero-content h1 { font-size: 3rem; color: #d4af37; letter-spacing: 2px; }
+
+.container { width: 90%; max-width: 700px; margin: -50px auto 100px; position: relative; }
+
+.info-section {
+    background: rgba(255,255,255,0.03);
+    padding: 40px; border-radius: 15px;
+    margin-bottom: 30px; border: 1px solid rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+.info-section:hover { border-color: rgba(212, 175, 55, 0.4); transform: translateY(-5px); }
+
+.section-title {
+    font-size: 1.5rem; color: #d4af37; font-weight: 700;
+    margin-bottom: 15px; display: flex; align-items: center; gap: 15px;
+}
+
+.section-title span { font-size: 0.9rem; color: #888; border: 1px solid #444; padding: 2px 8px; border-radius: 4px; }
+
+.gold-quote {
+    font-size: 1.4rem; font-style: italic; border-left: 3px solid #d4af37;
+    padding-left: 20px; color: #eee; margin-top: 20px;
+}
+
+@media (max-width: 768px) { .hero-content h1 { font-size: 2rem; } }
+/* আগের সব CSS ঠিক রেখে একদম নিচে এগুলো দিন */
+.info-link {
+    text-decoration: none; /* লিঙ্কের নিচের আন্ডারলাইন সরাবে */
+    display: block;
+    margin-bottom: 30px;
+    color: inherit;
+}
+
+.info-link:hover .info-section {
+    border-color: #d4af37;
+    background: rgba(212, 175, 55, 0.08);
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.legacy-footer {
+    text-align: center;
+    padding: 60px 0;
+    opacity: 0.5;
+}
+.legacy-footer .divider {
+    width: 50px;
+    height: 2px;
+    background: #d4af37;
+    margin: 0 auto 20px;
+}
+.legacy-footer i { color: #d4af37; font-size: 1.2rem; }
+.legacy-footer p { font-size: 0.9rem; margin-top: 10px; color: #888; letter-spacing: 1px; }

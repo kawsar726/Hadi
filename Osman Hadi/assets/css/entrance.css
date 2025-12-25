@@ -1,0 +1,138 @@
+/* প্রজেক্টের মেইন কালার: Gold: #d4af37, Deep Black: #050505 */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: #050505;
+    font-family: 'Hind Siliguri', sans-serif;
+    overflow: hidden;
+}
+
+#entrance-overlay {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+}
+
+/* ১. লাক্সারি অ্যালার্ট বক্স */
+.luxury-alert {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 40px;
+    padding: 60px 40px;
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+    animation: alertReveal 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+/* ২. ছবির চারপাশে ঘোরানো রিং (Unique Feature) */
+.image-wrapper {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 30px;
+}
+
+.rotating-ring {
+    position: absolute;
+    top: -10px; left: -10px; right: -10px; bottom: -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid #d4af37;
+    border-radius: 50%;
+    animation: rotateRing 4s linear infinite;
+}
+
+.premium-img {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    border: 4px solid #050505;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+/* ৩. গোল্ডেন শিমার টেক্সট এনিমেশন */
+.shimmer-text {
+    color: #d4af37;
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #8a6d3b, #d4af37, #fcf6ba, #d4af37, #8a6d3b);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite;
+}
+
+/* ৪. প্রিমিয়াম স্লোগান ডিজাইন */
+.slogan-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.line {
+    height: 1px; width: 40px;
+    background: #d4af37;
+    opacity: 0.5;
+}
+
+.premium-slogan {
+    color: #ccc;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.1rem;
+}
+
+/* ৫. গ্লোয়িং বাটন */
+.glow-btn {
+    background: linear-gradient(45deg, #0a0a0a, #1a1a1a);
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 15px 40px;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 30px auto 0;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.glow-btn:hover {
+    transform: translateY(-5px);
+    background: #d4af37;
+    color: #000;
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.5);
+}
+
+/* এনিমেশনসমূহ */
+@keyframes alertReveal {
+    from { opacity: 0; transform: scale(0.8) translateY(50px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes rotateRing {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+    to { background-position: 200%; }
+}
+
+/* রেসপন্সিভ */
+@media (max-width: 480px) {
+    .luxury-alert { padding: 40px 20px; }
+    .shimmer-text { font-size: 1.5rem; }
+    .premium-slogan { font-size: 0.95rem; }
+}

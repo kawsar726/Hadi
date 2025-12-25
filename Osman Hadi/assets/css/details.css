@@ -1,0 +1,37 @@
+/* ছবির জন্য বিশেষ স্টাইল */
+.profile-section {
+    float: right; /* ছবি ডানে থাকবে, লেখা বামে */
+    margin-left: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.hero-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%; /* গোল ছবি */
+    object-fit: cover;
+    border: 3px solid #d4af37; /* সোনালী বর্ডার */
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.img-caption {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+/* মোবাইলের জন্য ছবি উপরে চলে আসবে */
+@media (max-width: 600px) {
+    .profile-section {
+        float: none;
+        margin: 0 auto 30px;
+        display: block;
+    }
+    .hero-img {
+        width: 180px;
+        height: 180px;
+    }
+}

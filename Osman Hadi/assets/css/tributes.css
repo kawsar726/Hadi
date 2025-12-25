@@ -1,0 +1,61 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #050505;
+    font-family: 'Hind Siliguri', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#petalCanvas { position: fixed; top: 0; left: 0; z-index: 1; pointer-events: none; }
+
+/* ফিরে যান বাটন */
+.back-link { 
+    position: fixed; top: 30px; left: 30px; z-index: 1000;
+    color: #d4af37; text-decoration: none; font-weight: 600;
+    display: flex; align-items: center; gap: 10px;
+}
+
+.main-wrapper {
+    position: relative; z-index: 10;
+    width: 90%; max-width: 450px;
+    display: flex; flex-direction: column; align-items: center;
+    gap: 30px; padding: 60px 0;
+}
+
+/* মোমবাতি */
+.candle-box { text-align: center; }
+.candle { 
+    width: 45px; height: 110px; background: linear-gradient(#eee, #999); 
+    margin: 0 auto 30px; border-radius: 4px; position: relative;
+}
+.flame {
+    width: 20px; height: 40px; background: #ff7b00;
+    position: absolute; top: -45px; left: 50%; transform: translateX(-50%);
+    border-radius: 50% 50% 20% 20%; display: none;
+    box-shadow: 0 0 30px #ff7b00, 0 0 60px #ff3c00;
+    animation: flicker 0.1s infinite alternate;
+}
+@keyframes flicker { 0% { opacity: 0.8; transform: translateX(-50%) scale(1); } 100% { opacity: 1; transform: translateX(-50%) scale(1.1); } }
+
+.ignite-btn {
+    padding: 12px 30px; background: transparent; border: 2px solid #d4af37;
+    color: #d4af37; border-radius: 50px; cursor: pointer; font-weight: 700;
+}
+
+/* ফর্ম স্টাইল */
+.glass-form {
+    background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px);
+    padding: 25px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%; display: none; /* শুরুতে লুকানো */
+}
+
+input, textarea {
+    width: 100%; margin-bottom: 12px; padding: 12px;
+    background: rgba(0,0,0,0.5); border: 1px solid #444; color: #fff; border-radius: 8px;
+}
+.submit-btn { width: 100%; padding: 12px; background: #d4af37; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বীর শহীদ উসমান হাদি | আর্কাইভ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/entrance.css">
+</head>
+<body>
+
+    <div id="entrance-overlay">
+        <div class="smoke-effect"></div>
+
+        <div class="luxury-alert">
+            <div class="image-wrapper">
+                <div class="rotating-ring"></div>
+                <img src="hero.jpg" alt="Shaheed Osman Hadi" class="premium-img">
+            </div>
+
+            <div class="text-content">
+                <h1 class="shimmer-text">শহীদ উসমান শরীফ বিন হাদি</h1>
+                <div class="slogan-container">
+                    <span class="line left"></span>
+                    <p class="premium-slogan">"ফ্যাসিবাদ নিপাত যাক, ইনকিলাব জিন্দাবাদ"</p>
+                    <span class="line right"></span>
+                </div>
+            </div>
+
+            <div class="action-area">
+                <p class="memorial-date">স্মৃতিতে অম্লান | ১৯৯৩ — ২০২৫</p>
+                <button class="glow-btn" onclick="goToHome()">
+                    <span>তথ্যভাণ্ডারে প্রবেশ করুন</span>
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/entrance.js"></script>
+    <script>
+    function goToHome() {
+        const overlay = document.getElementById('entrance-overlay');
+        
+        // ১. প্রথমে একটি সুন্দর বিদায় এনিমেশন হবে (Fade Out)
+        overlay.style.transition = "all 0.8s ease";
+        overlay.style.opacity = "0";
+        overlay.style.transform = "scale(1.1)";
+        
+        // ২. ঠিক ০.৮ সেকেন্ড পর এটি আপনাকে home.html পেজে পাঠিয়ে দেবে
+        setTimeout(() => {
+            window.location.href = "home.html"; 
+        }, 800);
+    }
+</script>
+</body>
+</html>
